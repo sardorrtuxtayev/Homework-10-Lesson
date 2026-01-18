@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "firstname": "Sardor",
+        "lastname": "Tuxtayev",
+        "email": "sardor@gmail.com",
+        "password": "1234sardor",
+        "createdAt": "2026-01-18T15:56:38.321Z"
+    },
+    {
+        "id": 2,
+        "firstname": "Firdavs",
+        "lastname": "Zoitov",
+        "email": "firdavs@gmail.com",
+        "password": "1234firdavs",
+        "createdAt": "2026-01-18T15:58:18.654Z"
+    },
+    {
+        "id": 3,
+        "firstname": "Imomali",
+        "lastname": "Mamatqulov",
+        "email": "imomali@gmail.com",
+        "password": "1234imomali",
+        "createdAt": "2026-01-18T15:59:33.251Z"
+    }
+]
